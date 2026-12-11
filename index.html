@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Баня и Беседки — Загородный комплекс в Константиновке</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stoneBg: '#F6F4EF',
+            stoneAlt: '#EDE9E0',
+            pine: '#1B2420',
+            brick: '#B45334',
+            brickDark: '#964227',
+            ink: '#181A18',
+            muted: '#575B56',
+            line: '#D8D2C7'
+          },
+          fontFamily: {
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['Golos Text', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F6F4EF;
+      color: #181A18;
+      font-family: 'Golos Text', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .photo-fallback {
+      display: none;
+      background-color: #EDE9E0;
+      color: #575B56;
+    }
+    .img-broken + .photo-fallback {
+      display: flex;
+    }
+    .img-broken {
+      display: none;
+    }
+    .thumb-btn.is-active {
+      border-color: #B45334;
+      opacity: 1;
+    }
+  </style>
+</head>
+<body class="pb-20 sm:pb-0">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-stoneBg/95 backdrop-blur-sm border-b border-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex flex-col leading-tight">
+        <span class="font-serif text-lg sm:text-xl font-semibold text-pine tracking-tight">Баня и Беседки</span>
+        <span class="text-xs text-muted">с. Константиновка, ул. Беркет, 17</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-ink">
+        <a href="#zones" class="hover:text-brick transition-colors">Зоны отдыха</a>
+        <a href="#calculator" class="hover:text-brick transition-colors">Расчёт и бронь</a>
+        <a href="#conditions" class="hover:text-brick transition-colors">Условия и сервис</a>
+        <a href="#reviews" class="hover:text-brick transition-colors">Отзывы</a>
+        <a href="#contacts" class="hover:text-brick transition-colors">Как добраться</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-4">
+        <a href="tel://+79782030555" class="text-sm font-semibold text-pine hover:text-brick transition-colors whitespace-nowrap">
+          +7 (978) 203-05-55
+        </a>
+        <a href="#calculator" class="hidden md:inline-flex px-4 py-2.5 bg-pine text-stoneBg text-sm font-medium rounded-[4px] hover:bg-brick transition-colors whitespace-nowrap">
+          Забронировать
+        </a>
+      </div>
+
+      <button id="menuBtn" type="button" aria-label="Открыть меню" aria-expanded="false" class="lg:hidden p-2.5 border border-line rounded-[4px] text-pine hover:bg-stoneAlt transition-colors">
+        <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-line bg-stoneBg px-4 py-4 space-y-3">
+      <a href="#zones" class="mobile-nav-link block py-2 text-base font-medium text-ink border-b border-line/60">Зоны отдыха</a>
+      <a href="#calculator" class="mobile-nav-link block py-2 text-base font-medium text-ink border-b border-line/60">Расчёт и бронь</a>
+      <a href="#conditions" class="mobile-nav-link block py-2 text-base font-medium text-ink border-b border-line/60">Условия и сервис</a>
+      <a href="#reviews" class="mobile-nav-link block py-2 text-base font-medium text-ink border-b border-line/60">Отзывы</a>
+      <a href="#contacts" class="mobile-nav-link block py-2 text-base font-medium text-ink">Как добраться</a>
+      <div class="pt-2 flex flex-col gap-2">
+        <a href="tel://+79782030555" class="w-full text-center py-3 border border-pine text-pine font-medium rounded-[4px]">
+          Позвонить: +7 (978) 203-05-55
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (Asymmetric Editorial Layout) -->
+  <section id="top" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 lg:pb-20">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+      <div class="lg:col-span-6 space-y-6">
+        <p class="text-sm font-medium text-brick">
+          20 минут от Симферополя, Перовское поселение
+        </p>
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-[44px] font-semibold text-pine leading-[1.16] tracking-tight">
+          Русская баня, горячий чан и тёплые беседки у озера
+        </h1>
+        <p class="text-base sm:text-lg text-muted leading-relaxed">
+          Загородный комплекс в селе Константиновка для спокойного отдыха компанией или семьёй. Баня на дровах с двумя купелями, мангальные беседки с обогревом, рыбалка и четыре 2-местных номера на втором этаже.
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2 border-t border-line">
+          <div>
+            <div class="text-lg font-semibold text-pine">4,6 из 5</div>
+            <div class="text-xs text-muted mt-0.5">74 оценки на Яндекс Картах</div>
+          </div>
+          <div>
+            <div class="text-lg font-semibold text-pine">3 000 ₽</div>
+            <div class="text-xs text-muted mt-0.5">сутки в 2-местном номере</div>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <div class="text-lg font-semibold text-pine">Можно с собакой</div>
+            <div class="text-xs text-muted mt-0.5">разрешено со всеми животными</div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <a href="#calculator" class="px-6 py-3.5 bg-brick text-white text-sm sm:text-base font-medium rounded-[4px] hover:bg-brickDark transition-colors text-center whitespace-nowrap">
+            Рассчитать и забронировать
+          </a>
+          <a href="tel://+79782030555" class="px-6 py-3.5 border border-pine text-pine text-sm sm:text-base font-medium rounded-[4px] hover:bg-stoneAlt transition-colors text-center whitespace-nowrap">
+            Позвонить
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="border border-line rounded-[6px] overflow-hidden bg-stoneAlt">
+          <div class="aspect-[4/3] w-full overflow-hidden bg-stoneAlt">
+            <img
+              src="images/hero.jpg"
+              alt="Загородный комплекс Баня и Беседки в Константиновке"
+              decoding="async"
+              class="w-full h-full object-cover object-center"
+              onerror="this.classList.add('img-broken')"
+            >
+            <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center gap-2">
+              <svg class="w-10 h-10 text-pine/40" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 4l9 6.5M5 9.5V20h14V9.5M9 20v-6h6v6"/>
+              </svg>
+              <span class="text-sm font-medium text-pine">Загородный комплекс «Баня и Беседки»</span>
+              <span class="text-xs text-muted">Добавьте файл images/hero.jpg</span>
+            </div>
+          </div>
+          <div class="px-4 py-3 bg-stoneBg border-t border-line flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
+            <span>Территория комплекса в с. Константиновка</span>
+            <a href="https://yandex.ru/maps/org/banya_i_besedki/2392799686/gallery/" target="_blank" rel="noopener noreferrer" class="text-pine font-medium hover:text-brick transition-colors">
+              Смотреть 71 фото на Яндексе →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seasonal Offer Banner -->
+  <section class="bg-pine text-stoneBg border-y border-pine">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div class="max-w-2xl space-y-1.5">
+        <div class="text-xs font-medium text-stoneAlt/80">Предложение на холодный сезон</div>
+        <h2 class="font-serif text-xl sm:text-2xl font-medium">
+          Закрытые беседки с обогревом внутри и горячий чан под открытым небом
+        </h2>
+        <p class="text-sm text-stoneAlt/80">
+          В беседках тепло даже зимой: столы, скамьи, собственная мангальная зона и скидки на большие компании в зимний период.
+        </p>
+      </div>
+      <a href="#calculator" class="shrink-0 px-5 py-3 bg-brick text-white text-sm font-medium rounded-[4px] hover:bg-brickDark transition-colors text-center whitespace-nowrap">
+        Выбрать тёплую беседку
+      </a>
+    </div>
+  </section>
+
+  <!-- Zones Catalog -->
+  <section id="zones" class="scroll-mt-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-line">
+      <div>
+        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-pine">Зоны и форматы отдыха</h2>
+        <p class="text-sm text-muted mt-1">Показано объектов: <span id="zonesCount" class="font-semibold text-ink">4</span></p>
+      </div>
+
+      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Фильтр зон отдыха">
+        <button type="button" data-filter="all" class="zone-filter px-3.5 py-2 text-xs sm:text-sm font-medium rounded-[4px] bg-pine text-stoneBg transition-colors">Все зоны</button>
+        <button type="button" data-filter="banya" class="zone-filter px-3.5 py-2 text-xs sm:text-sm font-medium rounded-[4px] border border-line text-ink hover:bg-stoneAlt transition-colors">Баня и чан</button>
+        <button type="button" data-filter="gazebo" class="zone-filter px-3.5 py-2 text-xs sm:text-sm font-medium rounded-[4px] border border-line text-ink hover:bg-stoneAlt transition-colors">Беседки</button>
+        <button type="button" data-filter="rooms" class="zone-filter px-3.5 py-2 text-xs sm:text-sm font-medium rounded-[4px] border border-line text-ink hover:bg-stoneAlt transition-colors">Номера</button>
+        <button type="button" data-filter="lake" class="zone-filter px-3.5 py-2 text-xs sm:text-sm font-medium rounded-[4px] border border-line text-ink hover:bg-stoneAlt transition-colors">Рыбалка</button>
+      </div>
+    </div>
+
+    <div id="zonesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+      <!-- Card 1: Banya & Chan -->
+      <article data-category="banya" class="zone-card border border-line rounded-[6px] bg-stoneBg overflow-hidden flex flex-col">
+        <div class="card-gallery bg-stoneAlt border-b border-line" data-photos="images/banya.jpg,images/banya-2.jpg,images/banya-3.jpg" data-alt="Русская баня и чан на открытом воздухе">
+          <div class="relative aspect-[16/10] overflow-hidden bg-stoneAlt group">
+            <img
+              src="images/banya.jpg"
+              alt="Русская баня и чан на открытом воздухе"
+              class="gallery-main w-full h-full object-cover object-center transition-opacity duration-200"
+              onerror="this.classList.add('img-broken')"
+            >
+            <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center gap-1">
+              <span class="text-sm font-medium text-pine">Русская баня и чан</span>
+              <span class="text-xs text-muted">images/banya.jpg</span>
+            </div>
+            <button type="button" class="gallery-prev hidden absolute left-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-pine/75 text-stoneBg hover:bg-pine flex items-center justify-center transition-colors" aria-label="Предыдущее фото">‹</button>
+            <button type="button" class="gallery-next hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-pine/75 text-stoneBg hover:bg-pine flex items-center justify-center transition-colors" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter hidden absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded bg-pine/80 text-stoneBg text-[11px] font-medium">1 / 1</span>
+          </div>
+          <div class="gallery-thumbs hidden grid-cols-3 gap-1.5 p-2 bg-stoneBg border-t border-line"></div>
+        </div>
+        <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-serif text-xl font-semibold text-pine">Русская баня и чан</h3>
+              <span class="text-xs font-medium text-brick whitespace-nowrap">от 3 часов</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">
+              Настоящая русская парная на дровах, горячий чан под открытым небом и две купели с горячей и холодной водой. Для гостей подготовлены халаты, тапочки и душевая.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-line flex items-center justify-between gap-3">
+            <span class="text-xs text-muted">Будни 4 000 ₽/ч, выходные 4 500 ₽/ч</span>
+            <button type="button" data-select-zone="banya" class="select-zone-btn text-sm font-medium text-pine hover:text-brick transition-colors whitespace-nowrap">
+              Добавить в расчёт →
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2: Gazebos -->
+      <article data-category="gazebo" class="zone-card border border-line rounded-[6px] bg-stoneBg overflow-hidden flex flex-col">
+        <div class="card-gallery bg-stoneAlt border-b border-line" data-photos="images/besedka.jpg,images/besedka-2.jpg,images/besedka-3.jpg" data-alt="Беседки с мангальной зоной в Константиновке">
+          <div class="relative aspect-[16/10] overflow-hidden bg-stoneAlt group">
+            <img
+              src="images/besedka.jpg"
+              alt="Беседки с мангальной зоной в Константиновке"
+              class="gallery-main w-full h-full object-cover object-center transition-opacity duration-200"
+              onerror="this.classList.add('img-broken')"
+            >
+            <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center gap-1">
+              <span class="text-sm font-medium text-pine">Беседки с мангалом</span>
+              <span class="text-xs text-muted">images/besedka.jpg</span>
+            </div>
+            <button type="button" class="gallery-prev hidden absolute left-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-pine/75 text-stoneBg hover:bg-pine flex items-center justify-center transition-colors" aria-label="Предыдущее фото">‹</button>
+            <button type="button" class="gallery-next hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-pine/75 text-stoneBg hover:bg-pine flex items-center justify-center transition-colors" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter hidden absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded bg-pine/80 text-stoneBg text-[11px] font-medium">1 / 1</span>
+          </div>
+          <div class="gallery-thumbs hidden grid-cols-3 gap-1.5 p-2 bg-stoneBg border-t border-line"></div>
+        </div>
+        <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-serif text-xl font-semibold text-pine">Беседки с мангалом</h3>
+              <span class="text-xs font-medium text-brick whitespace-nowrap">от 5 000 ₽ / день</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">
+              Несколько беседок, оборудованных столами, скамейками и индивидуальной мангальной зоной. Есть открытые площадки, закрытые беседки и варианты с обогревом внутри.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-line flex items-center justify-between gap-3">
+            <span class="text-xs text-muted">Акция: 5 000–6 000 ₽ за световой день</span>
+            <button type="button" data-select-zone="gazebo" class="select-zone-btn text-sm font-medium text-pine hover:text-brick transition-colors whitespace-nowrap">
+              Добавить в расчёт →
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3: Rooms -->
+      <article data-category="rooms" class="zone-card border border-line rounded-[6px] bg-stoneBg overflow-hidden flex flex-col">
+        <div class="card-gallery bg-stoneAlt border-b border-line" data-photos="images/nomer.jpg,images/nomer-2.jpg,images/nomer-3.jpg" data-alt="Двухместные номера на втором этаже">
+          <div class="relative aspect-[16/10] overflow-hidden bg-stoneAlt group">
+            <img
+              src="images/nomer.jpg"
+              alt="Двухместные номера на втором этаже"
+              class="gallery-main w-full h-full object-cover object-center transition-opacity duration-200"
+              onerror="this.classList.add('img-broken')"
+            >
+            <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center gap-1">
+              <span class="text-sm font-medium text-pine">4 двухместных номера</span>
+              <span class="text-xs text-muted">images/nomer.jpg</span>
+            </div>
+            <button type="button" class="gallery-prev hidden absolute left-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-pine/75 text-stoneBg hover:bg-pine flex items-center justify-center transition-colors" aria-label="Предыдущее фото">‹</button>
+            <button type="button" class="gallery-next hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-pine/75 text-stoneBg hover:bg-pine flex items-center justify-center transition-colors" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter hidden absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded bg-pine/80 text-stoneBg text-[11px] font-medium">1 / 1</span>
+          </div>
+          <div class="gallery-thumbs hidden grid-cols-3 gap-1.5 p-2 bg-stoneBg border-t border-line"></div>
+        </div>
+        <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-serif text-xl font-semibold text-pine">Номера с ночёвкой</h3>
+              <span class="text-sm font-semibold text-pine whitespace-nowrap">3 000 ₽ / сутки</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">
+              Четыре тёплых 2-местных номера на втором этаже, чтобы не ехать в город после парения. В номере: кондиционер, телевизор, холодильник, Wi-Fi, душ, халаты, тапочки и мини-бар.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-line flex items-center justify-between gap-3">
+            <span class="text-xs text-muted">Заселение по предварительному бронированию</span>
+            <button type="button" data-select-zone="rooms" class="select-zone-btn text-sm font-medium text-pine hover:text-brick transition-colors whitespace-nowrap">
+              Добавить в расчёт →
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4: Fishing -->
+      <article data-category="lake" class="zone-card border border-line rounded-[6px] bg-stoneBg overflow-hidden flex flex-col">
+        <div class="card-gallery bg-stoneAlt border-b border-line" data-photos="images/ozero.jpg,images/ozero-2.jpg,images/ozero-3.jpg" data-alt="Озеро для рыбалки и зона отдыха">
+          <div class="relative aspect-[16/10] overflow-hidden bg-stoneAlt group">
+            <img
+              src="images/ozero.jpg"
+              alt="Озеро для рыбалки и зона отдыха"
+              class="gallery-main w-full h-full object-cover object-center transition-opacity duration-200"
+              onerror="this.classList.add('img-broken')"
+            >
+            <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center gap-1">
+              <span class="text-sm font-medium text-pine">Озеро для рыбалки</span>
+              <span class="text-xs text-muted">images/ozero.jpg</span>
+            </div>
+            <button type="button" class="gallery-prev hidden absolute left-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-pine/75 text-stoneBg hover:bg-pine flex items-center justify-center transition-colors" aria-label="Предыдущее фото">‹</button>
+            <button type="button" class="gallery-next hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-pine/75 text-stoneBg hover:bg-pine flex items-center justify-center transition-colors" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter hidden absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded bg-pine/80 text-stoneBg text-[11px] font-medium">1 / 1</span>
+          </div>
+          <div class="gallery-thumbs hidden grid-cols-3 gap-1.5 p-2 bg-stoneBg border-t border-line"></div>
+        </div>
+        <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="font-serif text-xl font-semibold text-pine">Рыбалка на озере и территория</h3>
+              <span class="text-xs font-medium text-brick whitespace-nowrap">1 000 ₽ / 2 удочки</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">
+              Тихий берег для рыбалки, терраса, детская площадка и парковка на территории. На базу можно приезжать с любыми домашними животными, включая собак.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-line flex items-center justify-between gap-3">
+            <span class="text-xs text-muted">Аренда удочки — 500 ₽</span>
+            <button type="button" data-select-zone="lake" class="select-zone-btn text-sm font-medium text-pine hover:text-brick transition-colors whitespace-nowrap">
+              Добавить в расчёт →
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Interactive Booking & Estimator -->
+  <section id="calculator" class="scroll-mt-20 bg-stoneAlt border-y border-line py-12 sm:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-8">
+        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-pine">Соберите формат отдыха и оставьте заявку</h2>
+        <p class="text-sm sm:text-base text-muted mt-2">
+          Отметьте нужные зоны — калькулятор сам учтёт тариф дня, доплату за гостей и сформирует заявку.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Controls -->
+        <form id="bookingForm" novalidate class="lg:col-span-7 bg-stoneBg border border-line rounded-[6px] p-5 sm:p-7 space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <label for="visitDate" class="text-sm font-medium text-pine">Желаемая дата</label>
+                <span id="tariffBadge" class="text-[11px] font-medium px-2 py-0.5 rounded bg-stoneAlt text-pine">Будний день</span>
+              </div>
+              <input id="visitDate" type="date" class="w-full px-3.5 py-2.5 bg-white border border-line rounded-[4px] text-sm text-ink focus:outline-none focus:border-pine">
+              <label class="inline-flex items-center gap-2 mt-2 cursor-pointer">
+                <input id="isHoliday" type="checkbox" class="w-3.5 h-3.5 accent-pine rounded">
+                <span class="text-xs text-muted">Праздничный день</span>
+              </label>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-pine mb-1.5">Количество гостей</label>
+              <div class="flex items-center border border-line rounded-[4px] bg-white">
+                <button type="button" id="guestsMinus" class="px-4 py-2.5 text-pine hover:bg-stoneAlt transition-colors font-medium" aria-label="Уменьшить количество гостей">−</button>
+                <span id="guestsValue" class="flex-1 text-center text-sm font-semibold text-ink">6</span>
+                <button type="button" id="guestsPlus" class="px-4 py-2.5 text-pine hover:bg-stoneAlt transition-colors font-medium" aria-label="Уменьшить количество гостей">+</button>
+              </div>
+              <p id="guestsHint" class="text-xs text-muted mt-2">Баня до 6 чел., беседки до 10 чел. без доплат</p>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex items-baseline justify-between gap-2">
+              <label class="text-sm font-medium text-pine">Русская баня и чан</label>
+              <span id="banyaRateLabel" class="text-xs font-medium text-brick">4 000 ₽/час</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2" id="banyaHoursGroup">
+              <button type="button" data-hours="0" class="banya-btn py-2.5 px-3 text-xs sm:text-sm border border-line rounded-[4px] bg-white text-ink hover:border-pine transition-colors">Не нужна</button>
+              <button type="button" data-hours="3" class="banya-btn py-2.5 px-3 text-xs sm:text-sm border border-pine rounded-[4px] bg-pine text-stoneBg font-medium transition-colors">3 часа</button>
+              <button type="button" data-hours="4" class="banya-btn py-2.5 px-3 text-xs sm:text-sm border border-line rounded-[4px] bg-white text-ink hover:border-pine transition-colors">4 часа</button>
+              <button type="button" data-hours="5" class="banya-btn py-2.5 px-3 text-xs sm:text-sm border border-line rounded-[4px] bg-white text-ink hover:border-pine transition-colors">5 часов</button>
+              <button type="button" data-hours="6" class="banya-btn py-2.5 px-3 text-xs sm:text-sm border border-line rounded-[4px] bg-white text-ink hover:border-pine transition-colors">6 часов</button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+              <label class="flex items-center gap-2.5 py-2 px-3 border border-line bg-white rounded-[4px] cursor-pointer">
+                <input id="withChan" type="checkbox" checked class="w-4 h-4 accent-pine rounded">
+                <span class="text-sm text-ink">Горячий чан · 4 000 ₽</span>
+              </label>
+
+              <div class="flex items-center justify-between gap-2 py-1.5 px-3 border border-line bg-white rounded-[4px]">
+                <span class="text-sm text-ink">Веники · 350 ₽</span>
+                <div class="flex items-center gap-2">
+                  <button type="button" id="broomsMinus" class="w-7 h-7 rounded border border-line text-pine hover:bg-stoneAlt transition-colors font-medium" aria-label="Уменьшить количество веников">−</button>
+                  <span id="broomsValue" class="w-5 text-center text-sm font-semibold text-ink">0</span>
+                  <button type="button" id="broomsPlus" class="w-7 h-7 rounded border border-line text-pine hover:bg-stoneAlt transition-colors font-medium" aria-label="Увеличить количество веников">+</button>
+                </div>
+              </div>
+            </div>
+
+            <label class="inline-flex items-center gap-2 cursor-pointer">
+              <input id="withBanshchik" type="checkbox" class="w-4 h-4 accent-pine rounded">
+              <span class="text-xs text-muted">Услуги банщика (по договорённости)</span>
+            </label>
+          </div>
+
+          <div class="space-y-2.5">
+            <label for="gazeboType" class="block text-sm font-medium text-pine">Беседка с мангалом (9:00–21:00)</label>
+            <select id="gazeboType" class="w-full px-3.5 py-2.5 bg-white border border-line rounded-[4px] text-sm text-ink focus:outline-none focus:border-pine">
+              <option value="none">Без беседки</option>
+              <option value="heated" selected>С обогревом (№ 1, 9) — 6 000 ₽</option>
+              <option value="closed">Закрытая (№ 3, 7) — 5 000 ₽</option>
+              <option value="open">Открытая (№ 2, 4, 6, 8) — 5 000 ₽</option>
+            </select>
+            <label id="gazeboEveningWrap" class="inline-flex items-center gap-2.5 cursor-pointer">
+              <input id="gazeboEvening" type="checkbox" class="w-4 h-4 accent-pine rounded">
+              <span class="text-sm text-ink">Продление с 21:00 до 23:00 (+3 000 ₽)</span>
+            </label>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-start">
+            <div>
+              <label class="block text-sm font-medium text-pine mb-1.5">2-местные номера (3 000 ₽/сут)</label>
+              <div class="flex items-center border border-line rounded-[4px] bg-white">
+                <button type="button" id="roomsMinus" class="px-4 py-2.5 text-pine hover:bg-stoneAlt transition-colors font-medium" aria-label="Уменьшить количество номеров">−</button>
+                <span id="roomsValue" class="flex-1 text-center text-sm font-semibold text-ink">0</span>
+                <button type="button" id="roomsPlus" class="px-4 py-2.5 text-pine hover:bg-stoneAlt transition-colors font-medium" aria-label="Увеличить количество номеров">+</button>
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <label class="flex items-center gap-2.5 py-2 px-3.5 border border-line bg-white rounded-[4px] cursor-pointer">
+                <input id="withLake" type="checkbox" class="w-4 h-4 accent-pine rounded">
+                <span class="text-sm text-ink">Рыбалка (2 удочки) · 1 000 ₽</span>
+              </label>
+
+              <div id="rodRentWrap" class="hidden flex items-center justify-between gap-2 py-1.5 px-3.5 border border-line bg-white rounded-[4px]">
+                <span class="text-sm text-ink">Аренда удочки · 500 ₽</span>
+                <div class="flex items-center gap-2">
+                  <button type="button" id="rodsMinus" class="w-7 h-7 rounded border border-line text-pine hover:bg-stoneAlt transition-colors font-medium" aria-label="Уменьшить количество удочек">−</button>
+                  <span id="rodsValue" class="w-5 text-center text-sm font-semibold text-ink">0</span>
+                  <button type="button" id="rodsPlus" class="w-7 h-7 rounded border border-line text-pine hover:bg-stoneAlt transition-colors font-medium" aria-label="Увеличить количество удочек">+</button>
+                </div>
+              </div>
+
+              <label class="flex items-center gap-2.5 py-2 px-3.5 border border-line bg-white rounded-[4px] cursor-pointer">
+                <input id="withPet" type="checkbox" class="w-4 h-4 accent-pine rounded">
+                <span class="text-sm text-ink">Приедем с питомцем</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-line grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="clientName" class="block text-sm font-medium text-pine mb-1.5">Ваше имя</label>
+              <input id="clientName" type="text" placeholder="Например, Андрей" class="w-full px-3.5 py-2.5 bg-white border border-line rounded-[4px] text-sm text-ink focus:outline-none focus:border-pine">
+            </div>
+            <div>
+              <label for="clientPhone" class="block text-sm font-medium text-pine mb-1.5">Телефон для связи</label>
+              <input id="clientPhone" type="tel" placeholder="+7 (978) 000-00-00" class="w-full px-3.5 py-2.5 bg-white border border-line rounded-[4px] text-sm text-ink focus:outline-none focus:border-pine">
+            </div>
+          </div>
+
+          <p id="formError" class="hidden text-sm text-brick font-medium"></p>
+
+          <button type="submit" class="w-full py-3.5 bg-brick text-white text-sm sm:text-base font-medium rounded-[4px] hover:bg-brickDark transition-colors">
+            Отправить заявку на расчёт и бронь
+          </button>
+        </form>
+
+        <!-- Summary Sidebar -->
+        <aside class="lg:col-span-5 lg:sticky lg:top-24 bg-pine text-stoneBg rounded-[6px] p-6 sm:p-7 space-y-5">
+          <div class="border-b border-white/15 pb-4">
+            <h3 class="font-serif text-xl font-medium">Ваш состав отдыха</h3>
+            <p class="text-xs text-stoneAlt/75 mt-1">Расчёт обновляется автоматически по выбранным параметрам</p>
+          </div>
+
+          <dl class="space-y-2.5 text-sm">
+            <div class="flex justify-between gap-4">
+              <dt class="text-stoneAlt/75">Дата и тариф</dt>
+              <dd id="sumDate" class="font-medium text-right">—</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt class="text-stoneAlt/75">Гости</dt>
+              <dd id="sumGuests" class="font-medium text-right">6 гостей</dd>
+            </div>
+          </dl>
+
+          <div id="breakdownList" class="border-t border-white/15 pt-3.5 space-y-2 text-sm"></div>
+
+          <div class="border-t border-white/15 pt-4 space-y-1.5">
+            <div class="flex items-baseline justify-between gap-2">
+              <span class="text-sm text-stoneAlt/80">Предварительный итог</span>
+              <span id="sumTotalPrice" class="text-2xl font-semibold text-white">0 ₽</span>
+            </div>
+            <p id="sumNote" class="text-xs text-stoneAlt/75 leading-relaxed">
+              Точное время и свободные окна подтвердит администратор.
+            </p>
+          </div>
+
+          <div class="pt-2 border-t border-white/15 flex items-center justify-between text-xs text-stoneAlt/80">
+            <span>Быстрая бронь:</span>
+            <a href="tel://+79782030555" class="text-white font-semibold hover:underline">+7 (978) 203-05-55</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conditions & Amenities -->
+  <section id="conditions" class="scroll-mt-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+      <div class="lg:col-span-5 space-y-3">
+        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-pine">Удобства и правила комплекса</h2>
+        <p class="text-sm sm:text-base text-muted leading-relaxed">
+          Данные подтверждены в карточке комплекса на Яндекс Картах и в официальном сообществе ВКонтакте.
+        </p>
+      </div>
+
+      <div class="lg:col-span-7 divide-y divide-line border-y border-line">
+        <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <div class="text-sm font-semibold text-pine">Банные принадлежности</div>
+          <div class="sm:col-span-2 text-sm text-muted">Халаты, тапочки, душевая, две купели (горячая и холодная), пользование мангалом.</div>
+        </div>
+        <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <div class="text-sm font-semibold text-pine">В беседках</div>
+          <div class="sm:col-span-2 text-sm text-muted">Мангал, вода и дрова внутри (в закрытых беседках № 1 и № 9 — обогреватель).</div>
+        </div>
+        <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <div class="text-sm font-semibold text-pine">В номерах (4 шт.)</div>
+          <div class="sm:col-span-2 text-sm text-muted">Кондиционер, телевизор, холодильник, Wi-Fi и мини-бар.</div>
+        </div>
+        <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <div class="text-sm font-semibold text-pine">Отдых с животными</div>
+          <div class="sm:col-span-2 text-sm text-muted">Посещение разрешено со всеми животными, включая собак.</div>
+        </div>
+        <div class="py-4 grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <div class="text-sm font-semibold text-pine">Запись и график</div>
+          <div class="sm:col-span-2 text-sm text-muted">Ежедневно до 19:00, работаем по предварительной записи.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="scroll-mt-20 bg-stoneAlt border-y border-line py-12 sm:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-pine">Отзывы гостей на Яндекс Картах</h2>
+          <p class="text-sm text-muted mt-1">Рейтинг 4,6 на основе 74 оценок и 25 отзывов</p>
+        </div>
+        <a href="https://yandex.ru/maps/org/banya_i_besedki/2392799686/reviews/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-pine hover:text-brick transition-colors underline">
+          Все 25 отзывов на Яндекс Картах
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-stoneBg border border-line rounded-[6px] p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-sm font-semibold text-pine">Вадим Корнеев</div>
+                <div class="text-xs text-muted">Знаток города 6 уровня</div>
+              </div>
+            </div>
+            <p class="text-sm text-ink leading-relaxed">
+              Хозяева приводят это место в интересное место отдыха, много палаток с разной ценовой политикой, вежливость и добродушный приём покупают Ваше внимание, снимали с друзьями всё очень понравилось, много локаций для фото, удобные и оборудованные беседки, готовят лобное место, место силы, шикарная банька с горячим чаном на открытом воздухе, в общем приехать и отдохнуть стоит, рекомендую!!!
+            </p>
+          </div>
+          <div class="pt-3 border-t border-line flex items-center justify-between gap-2 text-xs">
+            <span class="text-muted">27 марта 2026</span>
+            <a href="https://yandex.ru/maps/org/2392799686/reviews?reviews%5BpublicId%5D=benn037hnzzxyeb8a3hw2e6bjg&si=0ympeu76jnpq01kwcb66km8b0r&utm_source=review" target="_blank" rel="noopener noreferrer" class="font-medium text-pine hover:text-brick transition-colors">
+              Открыть на Яндексе →
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-stoneBg border border-line rounded-[6px] p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-sm font-semibold text-pine">Екатерина К.</div>
+                <div class="text-xs text-muted">Знаток города 4 уровня</div>
+              </div>
+            </div>
+            <p class="text-sm text-ink leading-relaxed">
+              Отдыхали не один раз, все очень понравилось! Очень красивая и ухоженная территория. Номерной фонд тоже на уровне. Сразу видно, что хозяин постоянно вкладывается в свое детище.
+Единственное, чего не хватило - это чайника в номере, утром после пробуждения очень хотелось выпить кофе.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-line flex items-center justify-between gap-2 text-xs">
+            <span class="text-muted">19 июля 2025</span>
+            <a href="https://yandex.ru/maps/org/2392799686/reviews?reviews%5BpublicId%5D=5w7jf29w2p6jyy6zjf7fuybdmm&si=0ympeu76jnpq01kwcb66km8b0r&utm_source=review" target="_blank" rel="noopener noreferrer" class="font-medium text-pine hover:text-brick transition-colors">
+              Открыть на Яндексе →
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-stoneBg border border-line rounded-[6px] p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-sm font-semibold text-pine">Александр Кондратенко</div>
+                <div class="text-xs text-muted">Знаток города 4 уровня</div>
+              </div>
+            </div>
+            <p class="text-sm text-ink leading-relaxed">
+              На момент посещения новая баня, все чисто и убрано. Хороший стиль бани с интересными, в хорошо смысле, элементами декора. Баню топили очень хорошо, то есть температуры держали до момента окончания нашего пребывания
+            </p>
+          </div>
+          <div class="pt-3 border-t border-line flex items-center justify-between gap-2 text-xs">
+            <span class="text-muted">2 марта 2025</span>
+            <a href="https://yandex.ru/maps/org/2392799686/reviews?reviews%5BpublicId%5D=xrdvpn8114pf2ud094gv0em010&si=0ympeu76jnpq01kwcb66km8b0r&utm_source=review" target="_blank" rel="noopener noreferrer" class="font-medium text-pine hover:text-brick transition-colors">
+              Открыть на Яндексе →
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts & Directions -->
+  <section id="contacts" class="scroll-mt-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5 space-y-5">
+        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-pine">Как добраться</h2>
+        <div class="space-y-4 text-sm">
+          <div>
+            <div class="text-xs text-muted">Адрес</div>
+            <div class="font-medium text-ink mt-0.5">Республика Крым, Симферопольский район, с. Константиновка, ул. Беркет, 17</div>
+            <button type="button" id="copyAddressBtn" class="mt-1.5 text-xs font-medium text-brick hover:underline">
+              Скопировать адрес для навигатора
+            </button>
+          </div>
+
+          <div>
+            <div class="text-xs text-muted">Телефон бронирования</div>
+            <a href="tel://+79782030555" class="block font-semibold text-lg text-pine hover:text-brick transition-colors mt-0.5">
+              +7 (978) 203-05-55
+            </a>
+          </div>
+
+          <div>
+            <div class="text-xs text-muted">Ориентир</div>
+            <div class="text-ink mt-0.5">20 минут от центра Симферополя, ближайшая остановка «Константиновка-1» (1,02 км).</div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="https://yandex.ru/maps/org/banya_i_besedki/2392799686/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 bg-pine text-stoneBg text-xs sm:text-sm font-medium rounded-[4px] hover:bg-brick transition-colors">
+              Открыть маршрут в Яндекс Картах
+            </a>
+            <a href="https://vk.ru/banyabesedki" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 border border-line text-ink text-xs sm:text-sm font-medium rounded-[4px] hover:bg-stoneAlt transition-colors">
+              Группа ВКонтакте
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-5">
+        <div class="border border-line rounded-[6px] bg-stoneAlt p-6 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-serif text-lg font-semibold text-pine">Перовское сельское поселение, с. Константиновка</span>
+            <span class="text-xs text-muted">ул. Беркет, 17</span>
+          </div>
+          <p class="text-sm text-muted leading-relaxed">
+            Удобный выезд со стороны Симферополя в сторону Константиновки и Клиновки. На территории комплекса предусмотрена парковка для автомобилей гостей.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs text-ink">
+            <div class="p-3.5 bg-stoneBg border border-line rounded-[4px]">
+              <div class="font-semibold text-pine">На автомобиле</div>
+              <div class="text-muted mt-1">Около 20 минут от Симферополя, парковка на территории комплекса.</div>
+            </div>
+            <div class="p-3.5 bg-stoneBg border border-line rounded-[4px]">
+              <div class="font-semibold text-pine">Предварительная запись</div>
+              <div class="text-muted mt-1">Позвоните перед выездом: <a href="tel://+79782030555" class="font-semibold text-pine hover:text-brick">+7 (978) 203-05-55</a>.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="border border-line rounded-[6px] bg-stoneBg p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="text-sm font-semibold text-pine">Сообщество ВКонтакте · @banyabesedki</div>
+            <p class="text-xs text-muted leading-relaxed max-w-md">
+              Сезонные акции на тёплые беседки, свободные окна и видео с территории (448+ подписчиков, подтверждённый бизнес).
+            </p>
+            <div class="text-xs font-medium text-ink pt-1">
+              Телефон: <a href="tel://+79782030555" class="text-pine hover:text-brick">+7 (978) 203-05-55</a>
+            </div>
+          </div>
+          <a href="https://vk.ru/banyabesedki" target="_blank" rel="noopener noreferrer" class="shrink-0 px-4 py-2.5 bg-pine text-stoneBg text-xs sm:text-sm font-medium rounded-[4px] hover:bg-brick transition-colors text-center whitespace-nowrap">
+            Перейти в ВК →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-line bg-stoneBg">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-muted">
+      <div>
+        <span class="font-semibold text-pine">Баня и Беседки</span> — загородный комплекс в с. Константиновка, ул. Беркет, 17
+      </div>
+      <div class="flex flex-wrap gap-4">
+        <a href="tel://+79782030555" class="hover:text-pine">+7 (978) 203-05-55</a>
+        <a href="https://vk.ru/banyabesedki" target="_blank" rel="noopener noreferrer" class="hover:text-pine">ВКонтакте</a>
+        <a href="https://yandex.ru/maps/org/banya_i_besedki/2392799686/" target="_blank" rel="noopener noreferrer" class="hover:text-pine">Яндекс Карты</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Action Bar -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-stoneBg border-t border-line px-4 py-2.5 flex gap-2">
+    <a href="tel://+79782030555" class="flex-1 py-2.5 border border-pine text-pine text-xs font-semibold rounded-[4px] text-center">
+      Позвонить
+    </a>
+    <a href="#calculator" class="flex-1 py-2.5 bg-brick text-white text-xs font-semibold rounded-[4px] text-center">
+      Рассчитать отдых
+    </a>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div id="bookingModal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalDialog" class="bg-stoneBg border border-line rounded-[6px] max-w-md w-full p-6 space-y-4">
+      <div class="flex items-start justify-between gap-4">
+        <h3 id="modalTitle" class="font-serif text-xl font-semibold text-pine">Заявка готова к отправке</h3>
+        <button type="button" id="closeModalBtn" class="text-muted hover:text-pine p-1" aria-label="Закрыть окно">✕</button>
+      </div>
+      <p class="text-xs text-muted leading-relaxed">
+        Текст бронирования скопирован в буфер обмена — откройте чат ВКонтакте и просто вставьте его в сообщение.
+      </p>
+      <div id="modalBody" class="p-3.5 bg-stoneAlt border border-line rounded-[4px] text-xs text-ink leading-relaxed whitespace-pre-line"></div>
+      <div class="flex flex-col sm:flex-row gap-2 pt-1">
+        <a id="openVkChatBtn" href="https://vk.me/banyabesedki" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 bg-brick text-white text-sm font-medium rounded-[4px] hover:bg-brickDark transition-colors text-center">
+          Отправить в ВКонтакте →
+        </a>
+        <button type="button" id="copyOrderBtn" class="py-2.5 px-4 border border-pine text-pine text-sm font-medium rounded-[4px] hover:bg-stoneAlt transition-colors">
+          Скопировать текст
+        </button>
+      </div>
+      <div class="pt-2 border-t border-line flex items-center justify-between text-xs text-muted">
+        <span>Или позвоните: <strong class="text-pine">+7 (978) 203-05-55</strong></span>
+        <button type="button" id="copyPhoneBtn" class="text-brick hover:underline">Скопировать номер</button>
+      </div>
+      <button type="button" id="modalOkBtn" class="sr-only">Готово</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-16 sm:bottom-6 right-4 sm:right-6 z-50 bg-pine text-stoneBg text-xs sm:text-sm px-4 py-2.5 rounded-[4px] border border-white/15">
+  </div>
+
+  <script>
+    (function () {
+      // Все тарифы и условия комплекса (сведены в единую конфигурацию)
+      const PRICING = {
+        banya: {
+          weekdayRate: 4000,   // Будни: 4 000 ₽/час
+          weekendRate: 4500,   // Выходные и праздничные: 4 500 ₽/час
+          newYearRate: 5000,   // Спецпредложение 20.12 – 15.01: 5 000 ₽/час
+          minHours: 3,         // Бронь от 3-х часов
+          includedGuests: 6,   // До 6 человек без доплаты
+          extraGuestFee: 500,  // Свыше 6 чел.: +500 ₽/чел.
+          chanPrice: 4000,     // Горячий чан: 4 000 ₽ / 3 часа
+          broomPrice: 350      // Веник: 350 ₽
+        },
+        gazebo: {
+          open: {
+            label: 'Открытая беседка (№ 2, 4, 6, 8)',
+            shortLabel: 'Открытая (№ 2, 4, 6, 8)',
+            price: 5000 // Акция (вместо 8 000 ₽)
+          },
+          closed: {
+            label: 'Закрытая беседка (№ 3, 7)',
+            shortLabel: 'Закрытая (№ 3, 7)',
+            price: 5000 // Акция (вместо 8 000 / 10 000 ₽)
+          },
+          heated: {
+            label: 'Беседка с обогревом (№ 1, 9)',
+            shortLabel: 'С обогревом (№ 1, 9)',
+            price: 6000 // Акция (вместо 10 000 ₽)
+          },
+          includedGuests: 10,     // До 10 чел. включено
+          maxGuests: 15,          // До 15 чел.
+          extraGuestFee: 500,     // С 11-го по 15-й гость: +500 ₽/чел.
+          eveningExtension: 3000  // Продление 21:00–23:00: +3 000 ₽
+        },
+        rooms: {
+          pricePerNight: 3000,
+          maxRooms: 4
+        },
+        fishing: {
+          basePrice: 1000,    // Рыбалка на 2 удочки: 1 000 ₽
+          rodRentPrice: 500   // Аренда удочки: 500 ₽
+        }
+      };
+
+      const FIXED_HOLIDAYS = new Set([
+        '01-01', '01-02', '01-03', '01-04', '01-05', '01-06', '01-07', '01-08',
+        '02-23', '03-08', '03-18', '05-01', '05-09', '06-12', '11-04'
+      ]);
+
+      function parseIsoDate(iso) {
+        if (!iso) return null;
+        const parts = iso.split('-').map(Number);
+        if (parts.length !== 3) return null;
+        return new Date(parts[0], parts[1] - 1, parts[2]);
+      }
+
+      function isNewYearPeriod(dateObj) {
+        if (!dateObj) return false;
+        const m = dateObj.getMonth() + 1;
+        const d = dateObj.getDate();
+        return (m === 12 && d >= 20) || (m === 1 && d <= 15);
+      }
+
+      function isAutoHoliday(dateObj) {
+        if (!dateObj) return false;
+        const mm = String(dateObj.getMonth() + 1).padStart(2, '0');
+        const dd = String(dateObj.getDate()).padStart(2, '0');
+        return FIXED_HOLIDAYS.has(mm + '-' + dd);
+      }
+
+      function formatRub(amount) {
+        return amount.toLocaleString('ru-RU') + ' ₽';
+      }
+
+      const dateInput = document.getElementById('visitDate');
+      const isHolidayInput = document.getElementById('isHoliday');
+      const todayIso = new Date().toISOString().split('T')[0];
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      dateInput.min = todayIso;
+      dateInput.value = tomorrow.toISOString().split('T')[0];
+      isHolidayInput.checked = isAutoHoliday(tomorrow);
+
+      // Card mini-galleries
+      document.querySelectorAll('.card-gallery').forEach(function (gallery) {
+        const rawList = (gallery.getAttribute('data-photos') || '')
+          .split(',')
+          .map(function (s) { return s.trim(); })
+          .filter(Boolean);
+        const altBase = gallery.getAttribute('data-alt') || '';
+        const mainImg = gallery.querySelector('.gallery-main');
+        const prevBtn = gallery.querySelector('.gallery-prev');
+        const nextBtn = gallery.querySelector('.gallery-next');
+        const counter = gallery.querySelector('.gallery-counter');
+        const thumbsBox = gallery.querySelector('.gallery-thumbs');
+
+        let validPhotos = [];
+        let currentIdx = 0;
+
+        function setSlide(idx) {
+          if (!validPhotos.length) return;
+          currentIdx = (idx + validPhotos.length) % validPhotos.length;
+          mainImg.classList.remove('img-broken');
+          mainImg.src = validPhotos[currentIdx];
+          mainImg.alt = altBase + ' — фото ' + (currentIdx + 1);
+          counter.textContent = (currentIdx + 1) + ' / ' + validPhotos.length;
+
+          thumbsBox.querySelectorAll('.thumb-btn').forEach(function (btn, i) {
+            btn.classList.toggle('is-active', i === currentIdx);
+          });
+        }
+
+        function rebuildControls() {
+          thumbsBox.innerHTML = '';
+          const multi = validPhotos.length > 1;
+          prevBtn.classList.toggle('hidden', !multi);
+          nextBtn.classList.toggle('hidden', !multi);
+          counter.classList.toggle('hidden', !multi);
+          thumbsBox.classList.toggle('hidden', !multi);
+          if (multi) {
+            thumbsBox.classList.add('grid');
+            validPhotos.forEach(function (src, i) {
+              const btn = document.createElement('button');
+              btn.type = 'button';
+              btn.className = 'thumb-btn aspect-[16/10] overflow-hidden rounded-[3px] border-2 border-transparent opacity-70 hover:opacity-100 transition-all' + (i === currentIdx ? ' is-active' : '');
+              btn.setAttribute('aria-label', 'Показать фото ' + (i + 1));
+              const img = document.createElement('img');
+              img.src = src;
+              img.alt = '';
+              img.className = 'w-full h-full object-cover object-center';
+              btn.appendChild(img);
+              btn.addEventListener('click', function () { setSlide(i); });
+              thumbsBox.appendChild(btn);
+            });
+          } else {
+            thumbsBox.classList.remove('grid');
+          }
+          if (validPhotos.length) {
+            setSlide(Math.min(currentIdx, validPhotos.length - 1));
+          }
+        }
+
+        const loadedMap = new Array(rawList.length).fill(null);
+        let checked = 0;
+        rawList.forEach(function (src, idx) {
+          const probe = new Image();
+          probe.onload = function () {
+            loadedMap[idx] = src;
+            checked += 1;
+            if (checked === rawList.length) {
+              validPhotos = loadedMap.filter(Boolean);
+              rebuildControls();
+            }
+          };
+          probe.onerror = function () {
+            checked += 1;
+            if (checked === rawList.length) {
+              validPhotos = loadedMap.filter(Boolean);
+              rebuildControls();
+            }
+          };
+          probe.src = src;
+        });
+
+        prevBtn.addEventListener('click', function () { setSlide(currentIdx - 1); });
+        nextBtn.addEventListener('click', function () { setSlide(currentIdx + 1); });
+      });
+
+      // Mobile menu
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuIconOpen = document.getElementById('menuIconOpen');
+      const menuIconClose = document.getElementById('menuIconClose');
+
+      function toggleMenu(forceClose) {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        const nextOpen = forceClose ? false : !isOpen;
+        mobileMenu.classList.toggle('hidden', !nextOpen);
+        menuIconOpen.classList.toggle('hidden', nextOpen);
+        menuIconClose.classList.toggle('hidden', !nextOpen);
+        menuBtn.setAttribute('aria-expanded', String(nextOpen));
+      }
+
+      menuBtn.addEventListener('click', function () { toggleMenu(false); });
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () { toggleMenu(true); });
+      });
+
+      // Zone filtering
+      const filterBtns = document.querySelectorAll('.zone-filter');
+      const zoneCards = document.querySelectorAll('.zone-card');
+      const zonesCount = document.getElementById('zonesCount');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const target = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-pine', 'text-stoneBg');
+            b.classList.add('border', 'border-line', 'text-ink');
+          });
+          btn.classList.add('bg-pine', 'text-stoneBg');
+          btn.classList.remove('border', 'border-line', 'text-ink');
+
+          let visible = 0;
+          zoneCards.forEach(function (card) {
+            const match = target === 'all' || card.getAttribute('data-category') === target;
+            card.classList.toggle('hidden', !match);
+            if (match) visible += 1;
+          });
+          zonesCount.textContent = String(visible);
+        });
+      });
+
+      // Calculator state
+      const state = {
+        guests: 6,
+        banyaHours: 3,
+        withChan: true,
+        brooms: 0,
+        withBanshchik: false,
+        gazebo: 'heated',
+        gazeboEvening: false,
+        rooms: 0,
+        withLake: false,
+        rentRods: 0,
+        withPet: false
+      };
+
+      const guestsValue = document.getElementById('guestsValue');
+      const guestsHint = document.getElementById('guestsHint');
+      const tariffBadge = document.getElementById('tariffBadge');
+      const banyaRateLabel = document.getElementById('banyaRateLabel');
+      const withChan = document.getElementById('withChan');
+      const broomsValue = document.getElementById('broomsValue');
+      const withBanshchik = document.getElementById('withBanshchik');
+      const gazeboType = document.getElementById('gazeboType');
+      const gazeboEveningWrap = document.getElementById('gazeboEveningWrap');
+      const gazeboEvening = document.getElementById('gazeboEvening');
+      const roomsValue = document.getElementById('roomsValue');
+      const withLake = document.getElementById('withLake');
+      const rodRentWrap = document.getElementById('rodRentWrap');
+      const rodsValue = document.getElementById('rodsValue');
+      const withPet = document.getElementById('withPet');
+
+      const sumDate = document.getElementById('sumDate');
+      const sumGuests = document.getElementById('sumGuests');
+      const breakdownList = document.getElementById('breakdownList');
+      const sumTotalPrice = document.getElementById('sumTotalPrice');
+      const sumNote = document.getElementById('sumNote');
+
+      function formatGuests(n) {
+        if (n % 10 === 1 && n % 100 !== 11) return n + ' гость';
+        if ([2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100)) return n + ' гостя';
+        return n + ' гостей';
+      }
+
+      function getTariffInfo() {
+        const d = parseIsoDate(dateInput.value);
+        const ny = isNewYearPeriod(d);
+        const dayOfWeek = d ? d.getDay() : 1;
+        const isWeekend = dayOfWeek === 0 || dayOfWeek === 6;
+        const holiday = isHolidayInput.checked;
+
+        if (ny) {
+          return {
+            code: 'newYear',
+            badge: 'Новый год (20.12–15.01)',
+            banyaRate: PRICING.banya.newYearRate
+          };
+        }
+        if (isWeekend || holiday) {
+          return {
+            code: 'weekend',
+            badge: holiday && !isWeekend ? 'Праздничный день' : 'Выходной / праздник',
+            banyaRate: PRICING.banya.weekendRate
+          };
+        }
+        return {
+          code: 'weekday',
+          badge: 'Будний день',
+          banyaRate: PRICING.banya.weekdayRate
+        };
+      }
+
+      function calculateBooking() {
+        const tariff = getTariffInfo();
+        const items = [];
+        let total = 0;
+
+        // 1. Баня
+        if (state.banyaHours >= PRICING.banya.minHours) {
+          const banyaBase = state.banyaHours * tariff.banyaRate;
+          total += banyaBase;
+          items.push({
+            label: 'Баня (' + state.banyaHours + ' ч × ' + formatRub(tariff.banyaRate) + ')',
+            amount: banyaBase
+          });
+
+          if (state.guests > PRICING.banya.includedGuests) {
+            const extraBanyaGuests = state.guests - PRICING.banya.includedGuests;
+            const extraBanyaSum = extraBanyaGuests * PRICING.banya.extraGuestFee;
+            total += extraBanyaSum;
+            items.push({
+              label: 'Доплата за гостей в бане (+' + extraBanyaGuests + ' чел.)',
+              amount: extraBanyaSum
+            });
+          }
+        }
+
+        // 2. Чан, веники, банщик
+        if (state.withChan) {
+          total += PRICING.banya.chanPrice;
+          items.push({
+            label: 'Горячий чан (3 часа)',
+            amount: PRICING.banya.chanPrice
+          });
+        }
+
+        if (state.brooms > 0) {
+          const broomsSum = state.brooms * PRICING.banya.broomPrice;
+          total += broomsSum;
+          items.push({
+            label: 'Веники (' + state.brooms + ' шт. × ' + formatRub(PRICING.banya.broomPrice) + ')',
+            amount: broomsSum
+          });
+        }
+
+        if (state.withBanshchik) {
+          items.push({
+            label: 'Услуги банщика',
+            textValue: 'по договорённости'
+          });
+        }
+
+        // 3. Беседка
+        if (state.gazebo !== 'none' && PRICING.gazebo[state.gazebo]) {
+          const gCfg = PRICING.gazebo[state.gazebo];
+          total += gCfg.price;
+          items.push({
+            label: gCfg.shortLabel + ' (9:00–21:00)',
+            amount: gCfg.price
+          });
+
+          if (state.guests > PRICING.gazebo.includedGuests) {
+            const extraGazeboGuests = state.guests - PRICING.gazebo.includedGuests;
+            const extraGazeboSum = extraGazeboGuests * PRICING.gazebo.extraGuestFee;
+            total += extraGazeboSum;
+            items.push({
+              label: 'Доплата за гостей в беседке (+' + extraGazeboGuests + ' чел.)',
+              amount: extraGazeboSum
+            });
+          }
+
+          if (state.gazeboEvening) {
+            total += PRICING.gazebo.eveningExtension;
+            items.push({
+              label: 'Продление беседки (21:00–23:00)',
+              amount: PRICING.gazebo.eveningExtension
+            });
+          }
+        }
+
+        // 4. Номера
+        if (state.rooms > 0) {
+          const roomsSum = state.rooms * PRICING.rooms.pricePerNight;
+          total += roomsSum;
+          items.push({
+            label: '2-местные номера (' + state.rooms + ' × 3 000 ₽)',
+            amount: roomsSum
+          });
+        }
+
+        // 5. Рыбалка и удочки
+        if (state.withLake) {
+          total += PRICING.fishing.basePrice;
+          items.push({
+            label: 'Рыбалка (на 2 удочки)',
+            amount: PRICING.fishing.basePrice
+          });
+
+          if (state.rentRods > 0) {
+            const rodsSum = state.rentRods * PRICING.fishing.rodRentPrice;
+            total += rodsSum;
+            items.push({
+              label: 'Аренда удочек (' + state.rentRods + ' шт.)',
+              amount: rodsSum
+            });
+          }
+        }
+
+        // 6. Питомец
+        if (state.withPet) {
+          items.push({
+            label: 'Отдых с питомцем',
+            textValue: 'включено'
+          });
+        }
+
+        return { tariff: tariff, items: items, total: total };
+      }
+
+      function renderSummary() {
+        const calc = calculateBooking();
+
+        guestsValue.textContent = String(state.guests);
+        broomsValue.textContent = String(state.brooms);
+        roomsValue.textContent = String(state.rooms);
+        rodsValue.textContent = String(state.rentRods);
+
+        tariffBadge.textContent = calc.tariff.badge;
+        banyaRateLabel.textContent = formatRub(calc.tariff.banyaRate) + '/час';
+
+        const hasGazebo = state.gazebo !== 'none';
+        gazeboEveningWrap.classList.toggle('hidden', !hasGazebo);
+        if (!hasGazebo) {
+          state.gazeboEvening = false;
+          gazeboEvening.checked = false;
+        }
+
+        rodRentWrap.classList.toggle('hidden', !state.withLake);
+        if (!state.withLake) {
+          state.rentRods = 0;
+          rodsValue.textContent = '0';
+        }
+
+        if (hasGazebo && state.guests > PRICING.gazebo.maxGuests) {
+          guestsHint.textContent = 'Внимание: беседки рассчитаны до 15 гостей';
+          guestsHint.classList.add('text-brick');
+          guestsHint.classList.remove('text-muted');
+        } else {
+          guestsHint.textContent = 'Баня до 6 чел., беседки до 10 чел. без доплат';
+          guestsHint.classList.remove('text-brick');
+          guestsHint.classList.add('text-muted');
+        }
+
+        const formattedDate = dateInput.value ? dateInput.value.split('-').reverse().join('.') : 'Не выбрана';
+        sumDate.textContent = formattedDate + ' · ' + calc.tariff.badge;
+        sumGuests.textContent = formatGuests(state.guests);
+
+        breakdownList.innerHTML = '';
+        if (!calc.items.length) {
+          const emptyRow = document.createElement('div');
+          emptyRow.className = 'text-xs text-stoneAlt/70';
+          emptyRow.textContent = 'Выберите баню, беседку, номер или рыбалку';
+          breakdownList.appendChild(emptyRow);
+        } else {
+          calc.items.forEach(function (item) {
+            const row = document.createElement('div');
+            row.className = 'flex justify-between gap-3';
+
+            const dt = document.createElement('span');
+            dt.className = 'text-stoneAlt/80';
+            dt.textContent = item.label;
+
+            const dd = document.createElement('span');
+            dd.className = 'font-medium text-right whitespace-nowrap';
+            dd.textContent = typeof item.amount === 'number' ? formatRub(item.amount) : item.textValue;
+
+            row.appendChild(dt);
+            row.appendChild(dd);
+            breakdownList.appendChild(row);
+          });
+        }
+
+        sumTotalPrice.textContent = formatRub(calc.total);
+        sumNote.textContent = state.withBanshchik
+          ? 'Услуги банщика согласовываются отдельно. Точное время подтвердит администратор.'
+          : 'Мангал, вода и дрова уже включены. Точное время подтвердит администратор.';
+      }
+
+      document.getElementById('guestsMinus').addEventListener('click', function () {
+        if (state.guests > 1) { state.guests -= 1; renderSummary(); }
+      });
+      document.getElementById('guestsPlus').addEventListener('click', function () {
+        if (state.guests < 20) { state.guests += 1; renderSummary(); }
+      });
+
+      document.getElementById('broomsMinus').addEventListener('click', function () {
+        if (state.brooms > 0) { state.brooms -= 1; renderSummary(); }
+      });
+      document.getElementById('broomsPlus').addEventListener('click', function () {
+        if (state.brooms < 10) { state.brooms += 1; renderSummary(); }
+      });
+
+      document.getElementById('roomsMinus').addEventListener('click', function () {
+        if (state.rooms > 0) { state.rooms -= 1; renderSummary(); }
+      });
+      document.getElementById('roomsPlus').addEventListener('click', function () {
+        if (state.rooms < PRICING.rooms.maxRooms) { state.rooms += 1; renderSummary(); }
+      });
+
+      document.getElementById('rodsMinus').addEventListener('click', function () {
+        if (state.rentRods > 0) { state.rentRods -= 1; renderSummary(); }
+      });
+      document.getElementById('rodsPlus').addEventListener('click', function () {
+        if (state.rentRods < 6) { state.rentRods += 1; renderSummary(); }
+      });
+
+      document.querySelectorAll('.banya-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.banyaHours = Number(btn.getAttribute('data-hours'));
+          document.querySelectorAll('.banya-btn').forEach(function (b) {
+            b.classList.remove('bg-pine', 'text-stoneBg', 'border-pine', 'font-medium');
+            b.classList.add('bg-white', 'text-ink', 'border-line');
+          });
+          btn.classList.add('bg-pine', 'text-stoneBg', 'border-pine', 'font-medium');
+          btn.classList.remove('bg-white', 'text-ink', 'border-line');
+          renderSummary();
+        });
+      });
+
+      dateInput.addEventListener('change', function () {
+        const d = parseIsoDate(dateInput.value);
+        isHolidayInput.checked = isAutoHoliday(d);
+        renderSummary();
+      });
+      isHolidayInput.addEventListener('change', renderSummary);
+      withChan.addEventListener('change', function () { state.withChan = withChan.checked; renderSummary(); });
+      withBanshchik.addEventListener('change', function () { state.withBanshchik = withBanshchik.checked; renderSummary(); });
+      gazeboType.addEventListener('change', function () { state.gazebo = gazeboType.value; renderSummary(); });
+      gazeboEvening.addEventListener('change', function () { state.gazeboEvening = gazeboEvening.checked; renderSummary(); });
+      withLake.addEventListener('change', function () { state.withLake = withLake.checked; renderSummary(); });
+      withPet.addEventListener('change', function () { state.withPet = withPet.checked; renderSummary(); });
+
+      // Quick select from zone cards
+      document.querySelectorAll('.select-zone-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const zone = btn.getAttribute('data-select-zone');
+          if (zone === 'banya' && state.banyaHours === 0) {
+            document.querySelector('.banya-btn[data-hours="3"]').click();
+          } else if (zone === 'gazebo') {
+            state.gazebo = 'heated';
+            gazeboType.value = 'heated';
+          } else if (zone === 'rooms' && state.rooms === 0) {
+            state.rooms = 1;
+          } else if (zone === 'lake') {
+            state.withLake = true;
+            withLake.checked = true;
+          }
+          renderSummary();
+          document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      // Toast helper
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.add('hidden'); }, 2600);
+      }
+
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(successMsg);
+          }).catch(function () {
+            fallbackCopy(text, successMsg);
+          });
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (e) {
+          showToast('Скопируйте вручную: ' + text);
+        }
+        document.body.removeChild(ta);
+      }
+
+      document.getElementById('copyAddressBtn').addEventListener('click', function () {
+        copyText('с. Константиновка, ул. Беркет, 17', 'Адрес скопирован в буфер обмена');
+      });
+
+      // Form validation & Modal
+      const bookingForm = document.getElementById('bookingForm');
+      const clientNameInput = document.getElementById('clientName');
+      const clientPhoneInput = document.getElementById('clientPhone');
+      const formError = document.getElementById('formError');
+      const bookingModal = document.getElementById('bookingModal');
+      const modalBody = document.getElementById('modalBody');
+
+      [dateInput, clientNameInput, clientPhoneInput].forEach(function (el) {
+        el.addEventListener('input', function () {
+          el.classList.remove('border-brick');
+          formError.classList.add('hidden');
+        });
+      });
+
+      bookingForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = clientNameInput.value.trim();
+        const phoneDigits = clientPhoneInput.value.replace(/\D/g, '');
+        let hasError = false;
+
+        if (!dateInput.value) {
+          dateInput.classList.add('border-brick');
+          hasError = true;
+        }
+        if (!name) {
+          clientNameInput.classList.add('border-brick');
+          hasError = true;
+        }
+        if (phoneDigits.length < 10) {
+          clientPhoneInput.classList.add('border-brick');
+          hasError = true;
+        }
+
+        if (hasError) {
+          formError.textContent = 'Проверьте дату, имя и номер телефона (минимум 10 цифр).';
+          formError.classList.remove('hidden');
+          return;
+        }
+
+        const calc = calculateBooking();
+        const lines = [
+          'Здравствуйте! Хочу забронировать отдых в «Баня и Беседки»:',
+          'Дата: ' + sumDate.textContent,
+          'Гости: ' + sumGuests.textContent
+        ];
+
+        calc.items.forEach(function (item) {
+          const val = typeof item.amount === 'number' ? formatRub(item.amount) : item.textValue;
+          lines.push('• ' + item.label + ' — ' + val);
+        });
+
+        lines.push('Предварительный итог: ' + formatRub(calc.total));
+        lines.push('Контакт: ' + name + ', ' + clientPhoneInput.value.trim());
+
+        const orderText = lines.join('\n');
+        modalBody.textContent = orderText;
+        window.__lastOrderText = orderText;
+        copyText(orderText, 'Текст заявки скопирован — вставьте его в чат ВК');
+        bookingModal.classList.remove('hidden');
+      });
+
+      function closeModal() {
+        bookingModal.classList.add('hidden');
+      }
+
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.getElementById('modalOkBtn').addEventListener('click', closeModal);
+      bookingModal.addEventListener('click', function (e) {
+        if (e.target === bookingModal) closeModal();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeModal();
+          toggleMenu(true);
+        }
+      });
+      document.getElementById('copyOrderBtn').addEventListener('click', function () {
+        if (window.__lastOrderText) {
+          copyText(window.__lastOrderText, 'Текст заявки скопирован');
+        }
+      });
+      document.getElementById('openVkChatBtn').addEventListener('click', function () {
+        if (window.__lastOrderText) {
+          copyText(window.__lastOrderText, 'Текст заявки скопирован — вставьте в диалог ВК');
+        }
+      });
+      document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          copyText('+7 (978) 203-05-55', 'Номер +7 (978) 203-05-55 скопирован (переход к звонку)');
+        });
+      });
+
+      document.getElementById('copyPhoneBtn').addEventListener('click', function () {
+        copyText('+7 (978) 203-05-55', 'Телефон +7 (978) 203-05-55 скопирован');
+      });
+
+      renderSummary();
+    })();
+  </script>
+</body>
+</html>
